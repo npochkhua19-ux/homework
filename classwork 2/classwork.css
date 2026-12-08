@@ -1,0 +1,28 @@
+.h1{
+    width: 500px;
+    height: 500px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSBoU_JJmHcV3Re7bZJ9TLg2TfVqqMCPnk5Ukw4Zu0x7NKau2XIUZW73RT8zeRr6LjwuWG4q1Ylk5UZViBEGWukiiCr4EcnUq9X9ol79WUKT_rWqKDsBc3ZKmL_rDa9xHe6X2AfCQnSlPH5&s=19);
+    background-position:bottom left ;
+    background-size: 300px;
+    background-repeat: no-repeat;
+}
+/* 
+dotted-წერტილებად აკეთებს ჩარჩოს
+dashed-წერტილებად აკეთებს ჩარჩოს მაგრამ უფრო ლამაზად
+doiuble-აორმაგებს ჩარჩოს
+solid-ჩვეულებრივ სწორ ხაზს აკეთებს
+ridge-ჩარჩოს შიგნით ამუქებს ფერს
+none-აქრობს ჩარჩოს
+inset-ჩარჩოში ნახევარ ფერს კვეთრს დატოვებს და ნახევარს ნათელს
+hidden-მალავს
+groove - ამუქებს ჩარჩოს გარედან
+
+
+*/
+.h1{
+    border-right: solid 3px;
+    border-left: solid 4px;
+    border-top: solid blue;
+    border-bottom: solid yellow;
+    border-radius: 20px ;
+}

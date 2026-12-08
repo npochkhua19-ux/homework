@@ -1,0 +1,17 @@
+.green{
+    /* background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSVNHwam_NIJ5C_IlVVF8DPPCr1zJ0zNoNDELyJnriHn6XZwqHmh5wzWYC&s=10);
+    width: 800px;
+    height: 500px;
+    /* background-repeat: repeat-x; */
+    /* background-size: cover;
+    background-color: blue;
+    background-repeat: no-repeat; */ 
+    background-color: black;
+    height: 400px;
+    width: 200px;
+    opacity: 0.5;
+}
+.blue{
+    color: red;
+    
+}

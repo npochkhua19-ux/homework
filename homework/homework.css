@@ -1,0 +1,50 @@
+.h1{ 
+background-color: black;
+color: white;
+}
+.h3{
+    width: 500px;
+    height: 500px;
+    background-image: url(licensed-image.webp);
+}
+.h4{
+    width: 500px;
+    height: 500px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQbZ1kiHJuIg4J8P4O8FIE4BE17X7eUHsici3aA5QmeUEGAXyLjkhkijmRzW6sz6ISNHzyaXGQnVhM0knR0dgKk9rL7kovSgSLYVYN7TCh8g_KC_wpAiRDSDQ46eseJ6LYM8giG7g02NqlLAD4q1vBg&s=19&ec=122332330);
+}
+.h2{
+    width: 200px;
+    height: 300px;
+    background-color: green;
+    opacity: 0.5;
+}
+.h5{
+    width: 500px;
+    height: 500px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWacTVqLMTSS4-4fJMtMkZJZDrjJAEXGml1Mw22-QuHA&s);
+    background-repeat: repeat-x;
+}
+.h5{
+    width: 500px;
+    height: 500px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWacTVqLMTSS4-4fJMtMkZJZDrjJAEXGml1Mw22-QuHA&s);
+    background-repeat: repeat-y;
+}
+.h6{
+width: 500px;
+height: 500px;
+background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWacTVqLMTSS4-4fJMtMkZJZDrjJAEXGml1Mw22-QuHA&s);
+background-repeat: no-repeat;
+}
+.h8{
+    width: 500px;
+    height: 500px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs-4V8-nYR31f4dLS2WRCj-NQossVLgGtawxnJXetLiA&s=10);
+    background-size: contain;
+}
+.h9{
+    width: 500px;
+    height: 500px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi5R7ZpVe-5WDLuhlhev5Y_s78JhvKNtOt7imds421Xw&s=10);
+    background-size: cover;
+}
